@@ -60,16 +60,7 @@ const router = createBrowserRouter([
             <AdminStudents />
           </ProtectedRoute>
         ),
-      },
-       {
-        path: "/presentation",
-        element: (
-          <ProtectedRoute>
-            <Presentation />
-          </ProtectedRoute>
-        ),
-      },
-    
+      }   
     ],
   },
 ]);
